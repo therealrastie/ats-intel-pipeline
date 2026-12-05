@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-05T07:13:30.065242+00:00",
+  "scanned_at": "2026-12-05T20:14:51.758393+00:00",
   "matches": [
     {
       "title": "Applied AI Delivery Lead",
@@ -108,7 +108,6 @@
     }
   ],
   "errors": [
-    "Medtronic: HTTPSConnectionPool(host='medtronic.wd1.myworkdayjobs.com', port=443): Read timed out. (read timeout=20)",
-    "CVS Health: HTTPSConnectionPool(host='cvshealth.wd1.myworkdayjobs.com', port=443): Read timed out. (read timeout=20)"
+    "CVS Health: 429 Client Error: Too Many Requests for url: https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
   ]
 }
