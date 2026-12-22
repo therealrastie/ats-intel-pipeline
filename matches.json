@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-22T00:18:59.473726+00:00",
+  "scanned_at": "2026-12-22T13:48:27.858301+00:00",
   "matches": [
     {
       "title": "Applied AI Delivery Lead",
@@ -150,6 +150,7 @@
     }
   ],
   "errors": [
+    "Veeva: HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=20)",
     "Medtronic: 429 Client Error: Too Many Requests for url: https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs",
     "CVS Health: 429 Client Error: Too Many Requests for url: https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
   ]
